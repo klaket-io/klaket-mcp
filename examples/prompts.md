@@ -35,6 +35,7 @@ web app.
 
 ## Account
 
-- "How many Klaket credits do I have, and what does a 10-second Swap Pro video cost?" → `get_account`
-  (`estimate_cost` is coming soon)
+- "How many Klaket credits do I have, and what does a 10-second Swap Pro video cost?" → `get_account`, `estimate_cost`
+- "Show me every Klaket price." → `get_pricing`
+- "Is my video ready?" → `get_job`, `list_jobs`
 - "What did I make this week?" → `list_recent_work`

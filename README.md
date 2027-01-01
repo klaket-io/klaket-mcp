@@ -72,7 +72,7 @@ Every tool that generates media works in two steps:
 | `create_landing_page`, `get_landing_page`, `publish_landing_page` | A landing page hosted at klaket.io |
 | `get_creation`, `list_recent_work` | Status and links of what you made |
 
-**Coming soon: Klaket Swap Pro, step by step**
+**Klaket Swap Pro, step by step** (live since 1 January 2027)
 
 | Tool | What it does |
 |---|---|
@@ -80,11 +80,17 @@ Every tool that generates media works in two steps:
 | `upload_media` | Bring your video or photo from a public link (free) |
 | `swap_pro_preview` | **Swap Pro step 1**: a preview image of your video with the change made (people, outfits, objects, logos, the setting); fix it in words |
 | `swap_pro_render` | **Swap Pro step 2**: the 1080p video, only after you approve the preview |
-| `generate_video` | AI video with a chosen engine |
+| `generate_video` | AI video with a chosen engine (Meta Muse Video 2, Kling 3, Seedance, Wan, Grok Imagine, PixVerse), price in credits per second |
 | `get_job`, `list_jobs` | Status of any job |
 
-Until the Swap Pro tools go live, Swap Pro runs in the web app:
+Every paid tool first returns the exact price and the balance, and only runs when called again with `confirm: true`
+after the user agrees. `swap_pro_render` only accepts a `preview_id` from `swap_pro_preview` (less than 24 hours old),
+so no full video is made from a result nobody has seen. Swap Pro also runs in the web app:
 [klaket.io/en/ai/klaket-swap-pro](https://klaket.io/en/ai/klaket-swap-pro?utm_source=github&utm_medium=readme&utm_campaign=klaket-mcp).
+Guides: [MCP server](https://klaket.io/en/mcp?utm_source=github&utm_medium=readme&utm_campaign=klaket-mcp) ·
+[Claude AI video generator](https://klaket.io/en/claude-ai-video-generator?utm_source=github&utm_medium=readme&utm_campaign=klaket-mcp) ·
+[ChatGPT video generator](https://klaket.io/en/chatgpt-video-generator?utm_source=github&utm_medium=readme&utm_campaign=klaket-mcp) ·
+[Face swap with Claude and ChatGPT](https://klaket.io/en/face-swap-with-claude-and-chatgpt?utm_source=github&utm_medium=readme&utm_campaign=klaket-mcp).
 
 > A posts-and-landing-pages-only version runs at `https://klaket.io/mcp/claude`. It is the "Klaket" plugin in the
 > Claude directory. Use `https://klaket.io/mcp` for video, swaps, images and music.
