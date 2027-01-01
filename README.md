@@ -8,6 +8,11 @@
 </p>
 
 <p align="center">
+  <a href="https://klaket.io/en/ai/klaket-swap-pro?utm_source=github&utm_medium=readme&utm_campaign=klaket-mcp"><img src="assets/swap-pro-before-after.gif" width="300" alt="Klaket Swap Pro before and after: one snap swaps the person and the car in a real video"></a><br>
+  <sub>Real example made with Klaket Swap Pro, the tool behind <code>swap_pro_preview</code> and <code>swap_pro_render</code>.</sub>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Transport" src="https://img.shields.io/badge/transport-streamable--http-ff5b35.svg">
   <img alt="Auth" src="https://img.shields.io/badge/auth-OAuth%202.1-ff5b35.svg">
