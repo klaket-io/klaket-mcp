@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "klaket": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://klaket.io/mcp"]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# ~/.codex/config.toml — Klaket remote MCP server (Streamable HTTP + OAuth).
+# After saving, run `codex mcp login klaket` to sign in (check the Codex docs for your version).
+[mcp_servers.klaket]
+url = "https://klaket.io/mcp"

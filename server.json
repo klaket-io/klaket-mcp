@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.klaket/mcp",
+  "title": "Klaket — AI video & Swap Pro",
+  "description": "AI video: swap person, outfit, product or scene in videos; AI video ads, images and songs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://klaket.io/en/claude",
+  "repository": {
+    "url": "https://github.com/klaket-io/klaket-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://klaket.io/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://klaket.io/mcp"
+    }
+  ]
+}
