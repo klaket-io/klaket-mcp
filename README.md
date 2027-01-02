@@ -84,7 +84,7 @@ Every tool that generates media works in two steps:
 | `get_pricing`, `estimate_cost` | Live price list; the exact cost of a job compared with your balance |
 | `upload_media` | Bring your video or photo from a public link (free) |
 | `swap_pro_preview` | **Swap Pro step 1**: a preview image of your video with the change made (people, outfits, objects, logos, the setting); fix it in words |
-| `swap_pro_render` | **Swap Pro step 2**: the 1080p video, only after you approve the preview |
+| `swap_pro_render` | **Swap Pro step 2**: the video (up to 1080p), only after you approve the preview |
 | `generate_video` | AI video with a chosen engine (Meta Muse Video 2, Kling 3, Seedance, Wan, Grok Imagine, PixVerse), price in credits per second |
 | `get_job`, `list_jobs` | Status of any job |
 
@@ -116,7 +116,7 @@ See [`examples/prompts.md`](examples/prompts.md). A few to try:
 | Job | Credits |
 |---|---|
 | Klaket Swap Pro preview | 35 |
-| Klaket Swap Pro video, 1080p | 85/s + 200 in total, with the preview included (10 s = 1,050) |
+| Klaket Swap Pro video, up to 1080p | 85/s + 200 in total, with the preview included (10 s = 1,050) |
 | Swap object, 720p / 1080p | 70/s / 90/s + 23 (10 s = 723 / 923) |
 | AI video per second, with sound, 720p | Grok Imagine 11 · Muse Video 2 25 · Seedance 2.0 56 · Kling 3 65 (+2 per video) |
 | Scene image for a video ad | 107 |
